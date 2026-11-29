@@ -190,8 +190,8 @@ catalogs:
       specifier: 8.0.1
       version: 8.0.1
     '@portabletext/types':
-      specifier: 4.0.2
-      version: 4.0.2
+      specifier: 4.0.3
+      version: 4.0.3
     '@supabase/ssr':
       specifier: 0.12.7
       version: 0.12.7
@@ -486,7 +486,7 @@ importers:
     devDependencies:
       '@portabletext/types':
         specifier: 'catalog:'
-        version: 4.0.2
+        version: 4.0.3
       '@tailwindcss/postcss':
         specifier: 'catalog:'
         version: 4.3.5
@@ -626,7 +626,7 @@ importers:
     devDependencies:
       '@portabletext/types':
         specifier: 'catalog:'
-        version: 4.0.2
+        version: 4.0.3
       '@tailwindcss/postcss':
         specifier: 'catalog:'
         version: 4.3.5
@@ -665,7 +665,7 @@ importers:
         version: 8.0.1(react@19.3.1)
       '@portabletext/types':
         specifier: 'catalog:'
-        version: 4.0.2
+        version: 4.0.3
       '@supabase/supabase-js':
         specifier: 'catalog:'
         version: 2.119.2(@opentelemetry/api@1.10.0)
@@ -956,7 +956,7 @@ importers:
     dependencies:
       '@portabletext/types':
         specifier: 'catalog:'
-        version: 4.0.2
+        version: 4.0.3
       '@supabase/ssr':
         specifier: 'catalog:'
         version: 0.12.7(@supabase/supabase-js@2.119.2(@opentelemetry/api@1.10.0))
@@ -1054,7 +1054,7 @@ importers:
     devDependencies:
       '@portabletext/types':
         specifier: 'catalog:'
-        version: 4.0.2
+        version: 4.0.3
       '@types/node':
         specifier: 'catalog:'
         version: 24.19.4
@@ -2602,8 +2602,8 @@ packages:
     resolution: {integrity: sha512-+qSqe0KnefuZfNLUhzQRTpbSKxslZof+3pNwxg0DC8dfZ1yLKyyBUw6iR7EpDL+SJlrnpiBfEcfmEuFitK1NSQ==}
     engines: {node: '>=22.12'}
 
-  '@portabletext/types@4.0.2':
-    resolution: {integrity: sha512-djfIGU9n6DRrunlvj2nIDAp17URo/nA4jSXGvf+Gupx8NLLy9fmJBZ3GL8yhqn9lSVc+cKCharjOa3aOBnWbRw==}
+  '@portabletext/types@4.0.3':
+    resolution: {integrity: sha512-jSCKrutPWitTg6gC9uf4qBbVjPZflFvZl2rSzqtMlypmP7AChg5ZJ2u4sDf2C9d9YyeTotqfT3sHZOoX1LlZIg==}
     engines: {node: '>=20.19 <22 || >=22.12'}
 
   '@preact/signals-core@1.14.5':
@@ -9355,7 +9355,7 @@ snapshots:
   '@portabletext/react@8.0.1(react@19.3.1)':
     dependencies:
       '@portabletext/toolkit': 6.0.0
-      '@portabletext/types': 4.0.2
+      '@portabletext/types': 4.0.3
       react: 19.3.1
 
   '@portabletext/schema@3.1.1': {}
@@ -9363,13 +9363,13 @@ snapshots:
   '@portabletext/to-html@6.0.0':
     dependencies:
       '@portabletext/toolkit': 6.0.0
-      '@portabletext/types': 4.0.2
+      '@portabletext/types': 4.0.3
 
   '@portabletext/toolkit@6.0.0':
     dependencies:
-      '@portabletext/types': 4.0.2
+      '@portabletext/types': 4.0.3
 
-  '@portabletext/types@4.0.2': {}
+  '@portabletext/types@4.0.3': {}
 
   '@preact/signals-core@1.14.5': {}
 
