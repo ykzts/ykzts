@@ -20,7 +20,7 @@ permissions:
 
 env:
   # renovate: datasource=npm depName=@playwright/test
-  PLAYWRIGHT_VERSION: 1.65.1
+  PLAYWRIGHT_VERSION: 1.65.2
   # renovate: datasource=github-releases depName=supabase/cli
   SUPABASE_VERSION: 3.4.0
 
