@@ -89,6 +89,20 @@
       groupSlug: 'skaffold',
       matchDatasources: ['docker'],
       matchDepNames: ['gcr.io/k8s-skaffold/skaffold']
+    },
+    {
+      description: 'Lexical moved from facebook/lexical to meta/lexical, which `monorepo:lexical` does not match yet',
+      groupName: 'lexical monorepo',
+      groupSlug: 'lexical-monorepo',
+      matchDatasources: ['npm'],
+      matchPackageNames: ['lexical', '@lexical/**']
+    },
+    {
+      description: 'Next.js publishes a shorthand repository URL (`vercel/next.js`) that `monorepo:nextjs` does not match',
+      groupName: 'nextjs monorepo',
+      groupSlug: 'nextjs-monorepo',
+      matchDatasources: ['npm'],
+      matchPackageNames: ['next', '@next/**', 'eslint-config-next']
     }
   ],
   postUpdateOptions: ['gomodTidyE', 'pnpmDedupe'],
