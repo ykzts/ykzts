@@ -16,6 +16,6 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "renovate": "45.15.1"
+    "renovate": "45.28.5"
   }
 }
