@@ -226,8 +226,8 @@ catalogs:
       specifier: 2.0.1
       version: 2.0.1
     '@vercel/config':
-      specifier: 0.15.3
-      version: 0.15.3
+      specifier: 0.16.0
+      version: 0.16.0
     '@vercel/microfrontends':
       specifier: 2.4.2
       version: 2.4.2
@@ -398,7 +398,7 @@ importers:
         version: 19.3.0(@types/react@19.3.3)
       '@vercel/config':
         specifier: 'catalog:'
-        version: 0.15.3
+        version: 0.16.0
       '@ykzts/tsconfig':
         specifier: workspace:*
         version: link:../../packages/tsconfig
@@ -516,7 +516,7 @@ importers:
         version: 19.3.0(@types/react@19.3.3)
       '@vercel/config':
         specifier: 'catalog:'
-        version: 0.15.3
+        version: 0.16.0
       '@vitejs/plugin-react':
         specifier: 'catalog:'
         version: 6.3.1(babel-plugin-react-compiler@1.0.0)(vite@8.4.2(@types/node@24.19.5)(jiti@2.7.0)(yaml@2.9.1))
@@ -3365,8 +3365,8 @@ packages:
       vue-router:
         optional: true
 
-  '@vercel/config@0.15.3':
-    resolution: {integrity: sha512-nEZ+hzCcjqRaDTrKsYx4EnxXdwtvE4QNfaFuHlBnxKx/LfPM77+cG4TqEfwlNQzflaFzvRSvEW4BT5F71v3Gpw==}
+  '@vercel/config@0.16.0':
+    resolution: {integrity: sha512-fNnyP8D/gLTzugBS4NKSk9NEs6+WQ8EcEyO96C1PSJRIdqHO6mElNLcKyGbOtz6TLjgCwXHBxTyLpB2AgFRpwQ==}
     hasBin: true
 
   '@vercel/microfrontends@2.4.2':
@@ -9788,7 +9788,7 @@ snapshots:
       next: 16.5.1(@babel/core@7.29.19(supports-color@7.2.0))(@opentelemetry/api@1.10.0)(@playwright/test@1.66.0)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
-  '@vercel/config@0.15.3':
+  '@vercel/config@0.16.0':
     dependencies:
       '@vercel/routing-utils': 6.6.2
       pretty-cache-header: 1.0.0
