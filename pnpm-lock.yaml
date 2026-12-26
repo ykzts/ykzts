@@ -187,8 +187,8 @@ catalogs:
       specifier: 16.5.3
       version: 16.5.3
     '@portabletext/react':
-      specifier: 8.0.2
-      version: 8.0.2
+      specifier: 8.0.3
+      version: 8.0.3
     '@portabletext/types':
       specifier: 4.0.3
       version: 4.0.3
@@ -425,7 +425,7 @@ importers:
     dependencies:
       '@portabletext/react':
         specifier: 'catalog:'
-        version: 8.0.2(react@19.3.1)
+        version: 8.0.3(react@19.3.1)
       '@supabase/supabase-js':
         specifier: 'catalog:'
         version: 2.121.0(@opentelemetry/api@1.10.0)
@@ -586,7 +586,7 @@ importers:
     dependencies:
       '@portabletext/react':
         specifier: 'catalog:'
-        version: 8.0.2(react@19.3.1)
+        version: 8.0.3(react@19.3.1)
       '@supabase/ssr':
         specifier: 'catalog:'
         version: 0.12.7(@supabase/supabase-js@2.121.0(@opentelemetry/api@1.10.0))
@@ -662,7 +662,7 @@ importers:
     dependencies:
       '@portabletext/react':
         specifier: 'catalog:'
-        version: 8.0.2(react@19.3.1)
+        version: 8.0.3(react@19.3.1)
       '@portabletext/types':
         specifier: 'catalog:'
         version: 4.0.3
@@ -2504,8 +2504,8 @@ packages:
     resolution: {integrity: sha512-8SjSlgftp+RD2YiomBQw7speHVfRuTM2IOfMPgIqq5hUvUyAvmi6N9D4ZSAZfkir31bv8f6JkHeX+61xbizAVQ==}
     engines: {node: '>=22.12'}
 
-  '@portabletext/react@8.0.2':
-    resolution: {integrity: sha512-D825eu342QAQ379bzUXcSR1XGfwRtORsVZaAA86JCKLlShKjELUedzyd0r2B+FBsD4iJsJELKLwTQFglGdL+tw==}
+  '@portabletext/react@8.0.3':
+    resolution: {integrity: sha512-jbY0YJP32by9iDCCNBMkby4Kitr8NlMpltpGUZDHZyFGJBReGTr7Uthi9nufjKH/G/aXl2j0aa8yF9xxHODkig==}
     engines: {node: '>=22.12'}
     peerDependencies:
       react: ^19
@@ -9101,7 +9101,7 @@ snapshots:
       linkify-it: 6.1.1
       markdown-it: 15.0.3
 
-  '@portabletext/react@8.0.2(react@19.3.1)':
+  '@portabletext/react@8.0.3(react@19.3.1)':
     dependencies:
       '@portabletext/toolkit': 6.1.1
       '@portabletext/types': 4.0.3
