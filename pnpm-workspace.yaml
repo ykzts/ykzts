@@ -6,7 +6,7 @@ packages:
 
 catalog:
   "@next/mdx": 16.5.3
-  "@portabletext/react": 8.0.2
+  "@portabletext/react": 8.0.3
   "@portabletext/types": 4.0.3
   "@supabase/ssr": 0.12.7
   "@supabase/supabase-js": 2.121.0
