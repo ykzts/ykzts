@@ -30,7 +30,7 @@
     "@commitlint/types": "21.3.0",
     "lefthook": "2.3.3",
     "turbo": "2.11.17",
-    "ultracite": "8.4.0"
+    "ultracite": "8.4.1"
   },
   "devEngines": {
     "packageManager": {
