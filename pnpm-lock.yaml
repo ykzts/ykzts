@@ -731,14 +731,14 @@ importers:
         specifier: 0.18.0
         version: 0.18.0(@types/node@24.19.5)(supports-color@7.2.0)(yauzl@3.4.0)
       '@mdx-js/loader':
-        specifier: 3.1.1
-        version: 3.1.1(supports-color@7.2.0)
+        specifier: 3.2.0
+        version: 3.2.0(supports-color@7.2.0)
       '@mdx-js/react':
-        specifier: 3.1.1
-        version: 3.1.1(@types/react@19.3.4)(react@19.3.1)
+        specifier: 3.2.0
+        version: 3.2.0(@types/react@19.3.4)(react@19.3.1)
       '@next/mdx':
         specifier: 'catalog:'
-        version: 16.5.3(@mdx-js/loader@3.1.1(supports-color@7.2.0))(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))
+        version: 16.5.3(@mdx-js/loader@3.2.0(supports-color@7.2.0))(@mdx-js/react@3.2.0(@types/react@19.3.4)(react@19.3.1))
       '@playwright/test':
         specifier: 1.66.1
         version: 1.66.1
@@ -2101,8 +2101,8 @@ packages:
       markdown-it:
         optional: true
 
-  '@mdx-js/loader@3.1.1':
-    resolution: {integrity: sha512-0TTacJyZ9mDmY+VefuthVshaNIyCGZHJG2fMnGaDttCt8HmjUF7SizlHJpaCDoGnN635nK1wpzfpx/Xx5S4WnQ==}
+  '@mdx-js/loader@3.2.0':
+    resolution: {integrity: sha512-myFO33Vo2dN+RcX0Dc40I1SSVqcjvQtKzc9jDn9t3VDlOLPZ2GLDY9tUBQGU+5qMrXufuCvIz8ygn3EujoKNQQ==}
     peerDependencies:
       webpack: '>=5'
     peerDependenciesMeta:
@@ -2112,8 +2112,8 @@ packages:
   '@mdx-js/mdx@3.1.1':
     resolution: {integrity: sha512-f6ZO2ifpwAQIpzGWaBQT2TXxPv6z3RBzQKpVftEWN78Vl/YweF1uwussDx8ECAXVtr3Rs89fKyG9YlzUs9DyGQ==}
 
-  '@mdx-js/react@3.1.1':
-    resolution: {integrity: sha512-f++rKLQgUVYDAtECQ6fn/is15GkEH9+nZPM3MS0RcxVqoTfawHvDlSCH7JbMhAM6uJ32v3eXLvLmLvjGu7PTQw==}
+  '@mdx-js/react@3.2.0':
+    resolution: {integrity: sha512-7mP3h6GRUI4l8sReo3j/f/tqtaBxasXo8XdkbJwC5hgCLaNUMEaYfq6B8TA/4w4ZLSpWIsyBL95wXqMmnNerQw==}
     peerDependencies:
       '@types/react': '>=16'
       react: '>=16'
@@ -6660,6 +6660,10 @@ packages:
     resolution: {integrity: sha512-i5uvt8C3ikiWeNZSVZNWcfZPItFQOsYTUAOkcUPGd8DqDy1uOUikjt5dG+uRlwyvR108Fb9DOd4GvXfT0N2/uQ==}
     engines: {node: '>= 12'}
 
+  source-map@0.8.0:
+    resolution: {integrity: sha512-d8EqvL+k/SOXCreS/SUzg2ciyHqBBLcN/yuRjFsbvVhHTE2pgei7oAhmPM7kWFbkX6OSMQfUq4KbkF3au9lhYQ==}
+    engines: {node: '>= 12'}
+
   space-separated-tokens@2.0.2:
     resolution: {integrity: sha512-PEGlAwrG8yXGXRjW32fGbg66JAlOAwbObuqVoJpv/mRgoWDQfgH1wDPvtzWyUSNAXBGSk8h755YDbbcEy3SH2Q==}
 
@@ -8647,10 +8651,11 @@ snapshots:
     optionalDependencies:
       markdown-it: 15.2.2
 
-  '@mdx-js/loader@3.1.1(supports-color@7.2.0)':
+  '@mdx-js/loader@3.2.0(supports-color@7.2.0)':
     dependencies:
       '@mdx-js/mdx': 3.1.1(supports-color@7.2.0)
-      source-map: 0.7.6
+      source-map: 0.8.0
+      vfile: 6.0.3
     transitivePeerDependencies:
       - supports-color
 
@@ -8684,7 +8689,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1)':
+  '@mdx-js/react@3.2.0(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@types/mdx': 2.0.14
       '@types/react': 19.3.4
@@ -8704,12 +8709,12 @@ snapshots:
 
   '@next/env@16.5.3': {}
 
-  '@next/mdx@16.5.3(@mdx-js/loader@3.1.1(supports-color@7.2.0))(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))':
+  '@next/mdx@16.5.3(@mdx-js/loader@3.2.0(supports-color@7.2.0))(@mdx-js/react@3.2.0(@types/react@19.3.4)(react@19.3.1))':
     dependencies:
       source-map: 0.7.6
     optionalDependencies:
-      '@mdx-js/loader': 3.1.1(supports-color@7.2.0)
-      '@mdx-js/react': 3.1.1(@types/react@19.3.4)(react@19.3.1)
+      '@mdx-js/loader': 3.2.0(supports-color@7.2.0)
+      '@mdx-js/react': 3.2.0(@types/react@19.3.4)(react@19.3.1)
 
   '@next/safe-image-optimization-darwin-arm64@0.0.5':
     optional: true
@@ -13490,6 +13495,8 @@ snapshots:
   source-map@0.6.1: {}
 
   source-map@0.7.6: {}
+
+  source-map@0.8.0: {}
 
   space-separated-tokens@2.0.2: {}
 
