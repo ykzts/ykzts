@@ -315,8 +315,8 @@ importers:
         specifier: 2.11.18
         version: 2.11.18
       ultracite:
-        specifier: 8.4.2
-        version: 8.4.2(@biomejs/biome@2.6.12)(prettier@3.10.3)
+        specifier: 8.4.3
+        version: 8.4.3(@biomejs/biome@2.6.12)(prettier@3.10.3)
 
   apps/admin:
     dependencies:
@@ -6969,8 +6969,8 @@ packages:
     resolution: {integrity: sha512-8iAasVS4wUx0gPLjH8Xtz2PeDzTSiy8QiLGu2DT3X5GU+egFEQhpnbtkehbAwjvDcxIERmCYcysiODFmE3Ud0Q==}
     engines: {node: '>=18'}
 
-  ultracite@8.4.2:
-    resolution: {integrity: sha512-U+5+QdENURpmp+CwNA9cojYDlIdQmnlVvU8wwCtcB1uhfglJ3aC09ohrw2aVd3RmHcm5ekp+vzfJkygOG70H/w==}
+  ultracite@8.4.3:
+    resolution: {integrity: sha512-b/J3VlNLB2kGyMjii39vEgc6DwJwHccMwIxGUsaiaofc8a4AUvS+hO5f+LM8kU+Mr9ob8/VbukJrxpSfoTnK/g==}
     engines: {node: '>=22.18.0'}
     hasBin: true
     peerDependencies:
@@ -13785,7 +13785,7 @@ snapshots:
 
   uint8array-extras@1.6.0: {}
 
-  ultracite@8.4.2(@biomejs/biome@2.6.12)(prettier@3.10.3):
+  ultracite@8.4.3(@biomejs/biome@2.6.12)(prettier@3.10.3):
     dependencies:
       '@clack/prompts': 1.9.0
       cli-truncate: 6.2.1
