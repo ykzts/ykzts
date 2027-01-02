@@ -47,8 +47,8 @@
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
     "@lhci/cli": "0.18.0",
-    "@mdx-js/loader": "3.1.1",
-    "@mdx-js/react": "3.1.1",
+    "@mdx-js/loader": "3.2.0",
+    "@mdx-js/react": "3.2.0",
     "@next/mdx": "catalog:",
     "@playwright/test": "1.66.1",
     "@tailwindcss/postcss": "catalog:",
